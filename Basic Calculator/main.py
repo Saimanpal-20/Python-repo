@@ -1,9 +1,4 @@
-
-# Simple Calculator in Python
-
-print("==============================")
 print("       SIMPLE CALCULATOR")
-print("==============================")
 
 # Take input from user
 num1 = float(input("Enter first number: "))
